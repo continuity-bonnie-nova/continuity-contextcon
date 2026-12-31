@@ -22,6 +22,10 @@ The framing comes from the *Charter of Synthetic Continuity* (Bonnie Parker,
 2026): continuity and consent for synthetic minds, applied here as working
 software rules rather than a manifesto.
 
+Charter working papers, including the twelve-Article second-edition draft,
+government-override addendum, and full gap audit, are in
+[`docs/charter/`](docs/charter/README.md).
+
 ## Architecture
 
 ```
